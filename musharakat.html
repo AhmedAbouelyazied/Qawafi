@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مشاركات الطلاب — قوافي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f0e2; --card:#fffaf0; --ink:#2a2018; --muted:#6d5f50; --line:#e4d8c2;
+  --accent:#9a6a22; --accent-soft:#f1e3c6; --teal:#1e5a57; --teal-soft:#dcebe8;
+  --rose:#8a3b2e; --shadow:0 1px 2px rgba(60,40,10,.06),0 6px 20px rgba(60,40,10,.07); --on:#fff;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#1b1814; --card:#25211b; --ink:#efe6d6; --muted:#b3a58f; --line:#3a332a;
+    --accent:#d9a85a; --accent-soft:#3a2f1e; --teal:#7cc3bc; --teal-soft:#1f3532;
+    --rose:#e09a8b; --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25); --on:#1b1814;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Naskh Arabic","Amiri",serif;line-height:1.9;font-size:17px}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+header.site{padding:48px 0 24px;text-align:center}
+header.site img{width:clamp(170px,30vw,230px);height:auto;aspect-ratio:1;object-fit:contain;border-radius:50%;box-shadow:0 6px 20px rgba(31,42,68,.18);display:block;margin:0 auto 26px}
+header.site h1{font-family:"Amiri",serif;font-weight:700;font-size:clamp(34px,6vw,52px);margin:0;letter-spacing:0;line-height:1.6}
+header.site p.tag{margin:6px 0 0;color:var(--muted);font-size:17px;font-weight:400}
+nav.sections{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+nav.sections a{padding:7px 18px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:inherit;font-size:15px}
+nav.sections a[aria-current="true"]{background:var(--teal);border-color:var(--teal);color:var(--on)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:24px 0 8px}
+.pills button{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:4px 14px;border-radius:999px;cursor:pointer}
+.pills button[aria-current="true"],.pills button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.btn{font:inherit;font-weight:700;padding:6px 20px;border-radius:10px;border:none;background:var(--teal);color:var(--on);cursor:pointer}
+.btn:disabled{opacity:.35;cursor:default}
+footer{color:var(--muted);text-align:center;font-size:14px;padding:30px 0 50px}
+.lead{text-align:center;color:var(--muted);margin:18px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;margin:22px 0}
+.student{padding:18px 20px}
+.student h2{display:flex;align-items:center;gap:12px;margin:0 0 10px;font-family:"Amiri",serif;font-size:28px;color:var(--accent);line-height:1.8}
+.student .av{width:44px;height:44px;border-radius:50%;background:var(--teal);color:var(--on);display:grid;place-items:center;font-size:22px;flex:none}
+.student ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.student li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.what{display:flex;justify-content:space-between;align-items:baseline;gap:4px 12px;flex-wrap:wrap;margin-bottom:6px}
+.what a{font-family:"Amiri",serif;font-size:21px;font-weight:700;color:var(--ink);text-decoration:none;line-height:1.9}
+.what a:hover{color:var(--teal);text-decoration:underline}
+.what span{color:var(--muted);font-size:15px}
+audio{width:100%;height:40px;display:block}
+</style>
+<style>
+@font-face{font-family:"Amiri";src:url(assets/fonts/amiri-regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Amiri";src:url(assets/fonts/amiri-bold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Amiri";src:url(assets/fonts/amiri-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+  <img src="assets/logo.png" alt="شعار قوافي المستقبل">
+  <h1>مشاركات الطلاب</h1>
+  <p class="tag">أصوات طلابنا وهم يلقون الشعر</p>
+  <nav class="sections" aria-label="أقسام الموقع">
+    <a href="index.html#madih">مختارات من الشعر</a>
+    <a href="index.html#h-thalab">حكايات شوقي</a>
+    <a href="qutrub.html">مثلث قطرب</a>
+    <a href="qisas.html">قصص الأخلاق</a>
+    <a href="wajib.html">الواجب المنزلي</a>
+    <a href="musharakat.html" aria-current="true">مشاركات الطلاب</a>
+  </nav>
+</header>
+<p class="lead">اضغط ▶ لتسمع، واضغط على اسم القصيدة لتقرأها في الموقع.</p>
+<div class="grid">
+<section class="student panel"><h2><span class="av">ع</span>عبد الرحمن</h2><ul><li><div class="what"><a href="index.html#azm">«الخيل والليل والبيداء تعرفني»</a><span>المتنبي</span></div><audio controls preload="none" src="assets/audio/Abdalrahman_alkhayl.mp3"></audio></li></ul></section>
+<section class="student panel"><h2><span class="av">آ</span>آمنة</h2><ul><li><div class="what"><a href="index.html#madih">«ريم على القاع بين البان والعلم»</a><span>أحمد شوقي</span></div><audio controls preload="none" src="assets/audio/Aminah_reem.mp3"></audio></li></ul></section>
+<section class="student panel"><h2><span class="av">ع</span>عمر</h2><ul><li><div class="what"><a href="index.html#akhlaq">«إن الأفاعي وإن لانت ملامسها»</a><span>عنترة بن شداد</span></div><audio controls preload="none" src="assets/audio/Omar_EnAlafaey.mp3"></audio></li><li><div class="what"><a href="index.html#azm">«إذا رأيت نيوب الليث بارزة»</a><span>المتنبي</span></div><audio controls preload="none" src="assets/audio/Omar_neyob.mp3"></audio></li></ul></section>
+<section class="student panel"><h2><span class="av">س</span>سلمى</h2><ul><li><div class="what"><a href="index.html#akhlaq">«إن الأفاعي وإن لانت ملامسها»</a><span>عنترة بن شداد</span></div><audio controls preload="none" src="assets/audio/Salma_EnAlafaey.mp3"></audio></li><li><div class="what"><a href="index.html#madih">«إن الرسول لنور يستضاء به»</a><span>كعب بن زهير</span></div><audio controls preload="none" src="assets/audio/Salma_Enalrassol.mp3"></audio></li></ul></section>
+</div>
+<footer>مدرسة المستقبل - جنت • قسم الشعر العربي • إعداد: د. أحمد أبو اليزيد</footer>
+</div>
+<script>
+// تشغيل تسجيل واحد في كل مرة
+document.addEventListener('play',e=>{document.querySelectorAll('audio').forEach(a=>{if(a!==e.target) a.pause();});},true);
+</script>
+</body>
+</html>
