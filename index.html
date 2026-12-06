@@ -98,7 +98,7 @@ dl.vocab dd{margin:0}
 .lesson::before{content:"الدرس: ";font-weight:700}
 .src{font-size:13px;color:var(--muted);padding:8px 22px 14px}
 .src a{color:var(--muted)}
-header.site img.logo{width:clamp(170px,30vw,230px);height:auto;aspect-ratio:1;object-fit:contain;border-radius:50%;box-shadow:0 6px 20px rgba(31,42,68,.18);display:block;margin:0 auto 10px}
+header.site img.logo{width:clamp(170px,30vw,230px);height:auto;aspect-ratio:1;object-fit:contain;border-radius:50%;box-shadow:0 6px 20px rgba(31,42,68,.18);display:block;margin:0 auto 26px}
 nav.sections{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
 nav.sections a,nav.sections span{padding:7px 18px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:inherit;font-size:15px}
 nav.sections a[aria-current="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
@@ -122,14 +122,14 @@ body.hide-scan details.scan{display:none}
 @font-face{font-family:"Amiri";src:url(assets/fonts/amiri-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
 </style>
 </head>
-<body>
+<body class="hide-scan">
 <div class="wrap">
   <header class="site">
     <img class="logo" src="assets/logo.png" alt="شعار قوافي المستقبل">
     <h1>عُيُونُ القَصِيد، لِلْجِيلِ الجَدِيد</h1>
     <p>مختارات من الشعر العربي من دروس مدرسة المستقبل</p>
     <nav class="sections" aria-label="أقسام الموقع">
-      <a href="#" data-sec="main" aria-current="true">المختارات</a>
+      <a href="#" data-sec="main" aria-current="true">مختارات من الشعر</a>
       <a href="#" data-sec="tales">حكايات شوقي</a>
       <a href="qutrub.html">مثلث قطرب</a>
       <a href="qisas.html">قصص الأخلاق</a>
@@ -141,7 +141,7 @@ body.hide-scan details.scan{display:none}
   <section class="virtue-intro" id="intro"></section>
 
   <div class="toolbar">
-    <label><input type="checkbox" id="scanToggle" checked> إظهار التقطيع العروضي</label>
+    <label><input type="checkbox" id="scanToggle"> إظهار التقطيع العروضي</label>
     <div class="legend"><span><b>/</b> حرف متحرك</span><span><b>٥</b> حرف ساكن</span></div>
   </div>
 
