@@ -11,7 +11,7 @@
 :root{--ink:#1F2A44;--soft:#46506A;--cream:#FFF8EC;--mint:#EAF4F1;--card:#FFFDF8;--verse:#F6EBD3;--sun:#FFC93C;
   --fatha:#C2410C;--kasra:#1D4ED8;--damma:#15803D;--line:#E6DCC8;--teal:#1e5a57}
 *{box-sizing:border-box}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:"Baloo Bhaijaan 2",Tahoma,sans-serif;font-size:18px;line-height:1.7}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Baloo Bhaijaan 2",Tahoma,sans-serif;font-size:18px;line-height:1.9}
 .wrap{max-width:1040px;margin:0 auto;padding:0 18px}
 header.site{text-align:center;padding:36px 0 10px}
 header.site img{width:clamp(170px,30vw,230px);height:auto;aspect-ratio:1;object-fit:contain;border-radius:50%;box-shadow:0 6px 20px rgba(31,42,68,.18);display:block;margin:0 auto}
@@ -37,17 +37,17 @@ nav.sections a[aria-current="true"]{background:var(--teal);border-color:var(--te
 .word-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .word-head h2{margin:0;font-size:40px;letter-spacing:6px}
 .word-head .count{color:var(--soft);font-weight:600}
-.verse{background:var(--verse);border-radius:14px;padding:14px 20px;margin:12px 0 18px;font-family:"Amiri",serif;font-size:24px;text-align:center}
-.verse p{margin:2px 0}
+.verse{background:var(--verse);border-radius:14px;padding:16px 20px;margin:12px 0 18px;font-family:"Amiri",serif;font-size:24px;text-align:center;line-height:2.5}
+.verse p{margin:4px 0}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .card{background:var(--card);border-radius:16px;border-top:8px solid;box-shadow:0 3px 12px rgba(31,42,68,.08);overflow:hidden;text-align:center;padding-bottom:14px}
 .card.fatha{border-color:var(--fatha)}.card.kasra{border-color:var(--kasra)}.card.damma{border-color:var(--damma)}
 .card svg{width:100%;height:auto;display:block}
-.pill{display:inline-block;margin:10px 0 0;padding:0 14px;border-radius:999px;color:#fff;font-weight:700;font-size:15px}
+.pill{display:inline-block;margin:14px 0 4px;padding:0 14px;border-radius:999px;color:#fff;font-weight:700;font-size:15px}
 .fatha .pill{background:var(--fatha)}.kasra .pill{background:var(--kasra)}.damma .pill{background:var(--damma)}
-.card .word{font-family:"Amiri",serif;font-size:36px;font-weight:700;margin:2px 0 0;line-height:1.5}
+.card .word{font-family:"Amiri",serif;font-size:36px;font-weight:700;margin:6px 0 4px;line-height:2}
 .fatha .word{color:var(--fatha)}.kasra .word{color:var(--kasra)}.damma .word{color:var(--damma)}
-.card .mean{margin:0 12px;font-size:18px}
+.card .mean{margin:0 12px;font-size:18px;line-height:1.9}
 .pager{display:flex;justify-content:space-between;margin:18px 0}
 .pager button,.qbtn{font:inherit;font-weight:700;padding:6px 20px;border-radius:10px;border:none;background:var(--ink);color:#fff;cursor:pointer}
 .pager button:disabled{opacity:.3;cursor:default}
@@ -55,17 +55,17 @@ nav.sections a[aria-current="true"]{background:var(--teal);border-color:var(--te
 .qmeta{color:var(--soft);font-weight:600;display:flex;justify-content:space-between}
 .quiz h2{margin:4px 0 12px;font-size:26px}
 .stim{display:grid;place-items:center;background:var(--mint);border-radius:14px;padding:16px;margin-bottom:14px;min-height:110px}
-.stim .big{font-family:"Amiri",serif;font-size:54px;font-weight:700}
+.stim .big{font-family:"Amiri",serif;font-size:54px;font-weight:700;line-height:2}
 .stim .prompt{font-size:24px;font-weight:700;text-align:center}
-.stim .sent{font-family:"Amiri",serif;font-size:28px;line-height:2;text-align:center}
+.stim .sent{font-family:"Amiri",serif;font-size:28px;line-height:2.6;text-align:center}
 .stim .blank{display:inline-block;min-width:90px;border-bottom:3px dashed var(--fatha);color:transparent}
 .stim .hl{color:var(--kasra);font-weight:700;background:#fff;border-radius:8px;padding:0 6px}
-.feedback .sent{font-family:"Amiri",serif;font-size:22px;font-weight:400;color:var(--ink);display:block;margin-top:4px}
+.feedback .sent{font-family:"Amiri",serif;font-size:22px;font-weight:400;color:var(--ink);display:block;margin-top:8px;line-height:2.5}
 .stim svg{max-width:420px;width:100%;height:auto;border-radius:10px}
 .opts{display:grid;gap:10px}
 .opt{font:inherit;display:flex;gap:12px;align-items:center;text-align:right;padding:10px 14px;border-radius:12px;border:2px solid var(--line);background:#fff;cursor:pointer;color:var(--ink)}
 .opt .let{background:var(--ink);color:#fff;border-radius:50%;width:32px;height:32px;display:grid;place-items:center;flex:none;font-weight:700}
-.opt.w .txt{font-family:"Amiri",serif;font-size:36px;font-weight:700;line-height:1.6}
+.opt.w .txt{font-family:"Amiri",serif;font-size:36px;font-weight:700;line-height:2.1}
 .opt.right{border-color:var(--damma);background:#E8F6EC}
 .opt.wrong{border-color:#DC2626;background:#FDECEC}
 .opt:disabled{cursor:default}
@@ -88,7 +88,7 @@ footer{color:var(--soft);text-align:center;font-size:14px;padding:30px 0 40px}
 @media (max-width:720px){.cards{grid-template-columns:1fr}.verse{font-size:20px}
   .card{display:grid;grid-template-columns:42% 1fr;grid-template-rows:auto auto 1fr;align-items:center;text-align:right;border-top:none;border-right:8px solid;padding:0}
   .card .pic{grid-row:1/4;align-self:stretch;display:flex}.card .pic svg{height:100%;object-fit:cover}
-  .card .pill{justify-self:start;margin:10px 12px 0}.card .word{margin:0 12px;font-size:30px}.card .mean{align-self:start;font-size:16px;margin-bottom:10px}}
+  .card .pill{justify-self:start;margin:12px 12px 2px}.card .word{margin:0 12px;font-size:30px;line-height:2}.card .mean{align-self:start;font-size:16px;margin-bottom:10px}}
 </style>
 <style>
 @font-face{font-family:"Amiri";src:url(assets/fonts/amiri-regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
