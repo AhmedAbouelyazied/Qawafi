@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الواجب المنزلي — قوافي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f0e2; --card:#fffaf0; --ink:#2a2018; --muted:#6d5f50; --line:#e4d8c2;
+  --accent:#9a6a22; --accent-soft:#f1e3c6; --teal:#1e5a57; --teal-soft:#dcebe8;
+  --rose:#8a3b2e; --shadow:0 1px 2px rgba(60,40,10,.06),0 6px 20px rgba(60,40,10,.07); --on:#fff;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#1b1814; --card:#25211b; --ink:#efe6d6; --muted:#b3a58f; --line:#3a332a;
+    --accent:#d9a85a; --accent-soft:#3a2f1e; --teal:#7cc3bc; --teal-soft:#1f3532;
+    --rose:#e09a8b; --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25); --on:#1b1814;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Naskh Arabic","Amiri",serif;line-height:1.9;font-size:17px}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+header.site{padding:48px 0 24px;text-align:center}
+header.site img{width:clamp(170px,30vw,230px);height:auto;aspect-ratio:1;object-fit:contain;border-radius:50%;box-shadow:0 6px 20px rgba(31,42,68,.18);display:block;margin:0 auto 26px}
+header.site h1{font-family:"Amiri",serif;font-weight:700;font-size:clamp(34px,6vw,52px);margin:0;letter-spacing:0;line-height:1.6}
+header.site p.tag{margin:6px 0 0;color:var(--muted);font-size:17px;font-weight:400}
+nav.sections{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+nav.sections a{padding:7px 18px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:inherit;font-size:15px}
+nav.sections a[aria-current="true"]{background:var(--teal);border-color:var(--teal);color:var(--on)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:24px 0 8px}
+.pills button{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:4px 14px;border-radius:999px;cursor:pointer}
+.pills button[aria-current="true"],.pills button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.btn{font:inherit;font-weight:700;padding:6px 20px;border-radius:10px;border:none;background:var(--teal);color:var(--on);cursor:pointer}
+.btn:disabled{opacity:.35;cursor:default}
+footer{color:var(--muted);text-align:center;font-size:14px;padding:30px 0 50px}
+.week{padding:22px 24px;margin:26px 0}
+.dates{display:flex;justify-content:center;gap:8px 26px;flex-wrap:wrap;background:var(--accent-soft);border-radius:12px;padding:10px 16px;font-size:18px}
+.dates b{color:var(--accent)}
+.tasks{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}
+.tasks li{display:flex;align-items:flex-start;gap:14px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--paper)}
+.tasks label{display:flex;align-items:center;gap:10px;cursor:pointer;flex:none;padding-top:4px}
+.tasks input{width:22px;height:22px;accent-color:var(--teal);cursor:pointer;margin:0}
+.tasks .n{background:var(--teal);color:var(--on);border-radius:50%;width:30px;height:30px;display:grid;place-items:center;font-weight:700}
+.tasks .t{flex:1;font-size:19px;line-height:1.9}
+.tasks .t>a{color:inherit;text-decoration:none;font-weight:600}
+.tasks .t>a:hover{color:var(--teal);text-decoration:underline}
+.tasks .go{flex:none;align-self:center;text-decoration:none;font-weight:700;font-size:15px;padding:4px 14px;border-radius:999px;background:var(--teal);color:var(--on)}
+.tasks li.ok{opacity:.6}.tasks li.ok .t>a{text-decoration:line-through}
+.note{margin:6px 0 4px;color:var(--muted);font-size:15px}
+.roots{display:flex;flex-wrap:wrap;gap:6px}
+.roots a{font-size:15px;letter-spacing:2px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:0 12px;text-decoration:none;color:var(--ink)}
+.roots a:hover{border-color:var(--teal);color:var(--teal)}
+.done{text-align:center;font-weight:700;color:var(--teal);margin:14px 0 0;min-height:1.9em}
+@media (max-width:600px){.week{padding:16px 12px}.tasks li{flex-wrap:wrap}.tasks .t{flex:1 1 200px}.tasks .go{margin-inline-start:auto}}
+</style>
+<style>
+@font-face{font-family:"Amiri";src:url(assets/fonts/amiri-regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Amiri";src:url(assets/fonts/amiri-bold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Amiri";src:url(assets/fonts/amiri-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+  <img src="assets/logo.png" alt="شعار قوافي المستقبل">
+  <h1>الواجب المنزلي</h1>
+  <p class="tag">ما يُراجعه الطالب خلال الأسبوع</p>
+  <nav class="sections" aria-label="أقسام الموقع">
+    <a href="index.html#madih">مختارات من الشعر</a>
+    <a href="index.html#h-thalab">حكايات شوقي</a>
+    <a href="qutrub.html">مثلث قطرب</a>
+    <a href="qisas.html">قصص الأخلاق</a>
+    <a href="wajib.html" aria-current="true">الواجب المنزلي</a>
+  </nav>
+</header>
+<section class="week panel">
+  <div class="dates"><span>من يوم <b>الأحد ٦ ديسمبر</b></span><span>إلى يوم <b>السبت ١٢ ديسمبر ٢٠٢٦</b></span></div>
+  <ol class="tasks"><li><label><input type="checkbox" data-k="2026-12-06-0"><span class="n">١</span></label><div class="t"><a href="qisas.html#sidq-1">قراءة قصة «الْمِزْهَرِيَّةُ الْمَكْسُورَةُ» من قصص الأخلاق</a></div><a class="go" href="qisas.html#sidq-1">افتح ←</a></li><li><label><input type="checkbox" data-k="2026-12-06-1"><span class="n">٢</span></label><div class="t"><a href="qutrub.html#ghamr">مراجعة مثلث قطرب من البداية حتى مادة (ق س ط)</a><p class="note">١٢ كلمة:</p><div class="roots"><a href="qutrub.html#ghamr">غ م ر</a><a href="qutrub.html#salam">س ل ا م</a><a href="qutrub.html#kalam">ك ل ا م</a><a href="qutrub.html#harra">ح ر ة</a><a href="qutrub.html#hilm">ح ل م</a><a href="qutrub.html#sabt">س ب ت</a><a href="qutrub.html#sahm">س هـ م</a><a href="qutrub.html#daawa">د ع و</a><a href="qutrub.html#shurb">ش ر ب</a><a href="qutrub.html#khrq">خ ر ق</a><a href="qutrub.html#laha">ل ح ا</a><a href="qutrub.html#qast">ق س ط</a></div></div><a class="go" href="qutrub.html#ghamr">افتح ←</a></li><li><label><input type="checkbox" data-k="2026-12-06-2"><span class="n">٣</span></label><div class="t"><a href="qutrub.html#nazm">مراجعة مقدمة نظم المكناسي «المُورِث»</a></div><a class="go" href="qutrub.html#nazm">افتح ←</a></li><li><label><input type="checkbox" data-k="2026-12-06-3"><span class="n">٤</span></label><div class="t"><a href="index.html#h-ashbal">مراجعة قصيدة «لمّا دعا داعي أبي الأشبال» لأحمد شوقي</a></div><a class="go" href="index.html#h-ashbal">افتح ←</a></li></ol>
+  <p class="done" aria-live="polite"></p>
+</section>
+<footer>مدرسة المستقبل - جنت • قسم الشعر العربي • إعداد: د. أحمد أبو اليزيد</footer>
+</div>
+<script>
+document.querySelectorAll('.week').forEach(w=>{
+  const boxes=[...w.querySelectorAll('input[type=checkbox]')], msg=w.querySelector('.done');
+  const upd=()=>{boxes.forEach(b=>b.closest('li').classList.toggle('ok',b.checked));
+    msg.textContent=boxes.every(b=>b.checked)?'أحسنت! أنجزت واجب هذا الأسبوع كله.':'';};
+  boxes.forEach(b=>{try{b.checked=localStorage.getItem('wajib-'+b.dataset.k)==='1';}catch(e){}
+    b.addEventListener('change',()=>{try{localStorage.setItem('wajib-'+b.dataset.k,b.checked?'1':'0');}catch(e){} upd();});});
+  upd();
+});
+</script>
+</body>
+</html>
