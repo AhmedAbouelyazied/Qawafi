@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>النحو للصغار — قوافي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f0e2; --card:#fffaf0; --ink:#2a2018; --muted:#6d5f50; --line:#e4d8c2;
+  --accent:#9a6a22; --accent-soft:#f1e3c6; --teal:#1e5a57; --teal-soft:#dcebe8;
+  --rose:#8a3b2e; --shadow:0 1px 2px rgba(60,40,10,.06),0 6px 20px rgba(60,40,10,.07); --on:#fff;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#1b1814; --card:#25211b; --ink:#efe6d6; --muted:#b3a58f; --line:#3a332a;
+    --accent:#d9a85a; --accent-soft:#3a2f1e; --teal:#7cc3bc; --teal-soft:#1f3532;
+    --rose:#e09a8b; --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25); --on:#1b1814;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Naskh Arabic","Amiri",serif;line-height:1.9;font-size:17px}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+header.site{padding:48px 0 24px;text-align:center}
+header.site img{width:clamp(170px,30vw,230px);height:auto;aspect-ratio:1;object-fit:contain;border-radius:50%;box-shadow:0 6px 20px rgba(31,42,68,.18);display:block;margin:0 auto 26px}
+header.site h1{font-family:"Amiri",serif;font-weight:700;font-size:clamp(34px,6vw,52px);margin:0;letter-spacing:0;line-height:1.6}
+header.site p.tag{margin:6px 0 0;color:var(--muted);font-size:17px;font-weight:400}
+nav.sections{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+nav.sections a{padding:7px 18px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:inherit;font-size:15px}
+nav.sections a[aria-current="true"]{background:var(--teal);border-color:var(--teal);color:var(--on)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:24px 0 8px}
+.pills button{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:4px 14px;border-radius:999px;cursor:pointer}
+.pills button[aria-current="true"],.pills button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.btn{font:inherit;font-weight:700;padding:6px 20px;border-radius:10px;border:none;background:var(--teal);color:var(--on);cursor:pointer}
+.btn:disabled{opacity:.35;cursor:default}
+footer{color:var(--muted);text-align:center;font-size:14px;padding:30px 0 50px}
+/* ألوان أنواع الكلمة من ألوان الموقع نفسها؛ والأزرق والبرتقالي والأخضر محجوزة للحركات (كما في مثلث قطرب) */
+:root{--ism:var(--teal);--fil:var(--accent);--harf:var(--rose);--ok:#15803D;--wrong:#DC2626}
+@media (prefers-color-scheme:dark){:root{--ok:#4ADE80;--wrong:#F87171}}
+.levels{margin-top:26px}
+.levels button:disabled{opacity:.5;cursor:default}
+.levels small{font-size:12px;opacity:.8}
+.ldesc{text-align:center;color:var(--muted);margin:4px 0 0}
+.chips{margin:14px 0}
+.chips button.tool{border-color:var(--teal);color:var(--teal);font-weight:700}
+.chips button.tool[aria-current="true"]{background:var(--teal);color:var(--on)}
+.lesson,.game{padding:22px 24px;margin:8px 0 18px}
+.lesson h2,.game h2{font-family:"Amiri",serif;font-size:32px;color:var(--accent);margin:0 0 8px;line-height:1.8;display:flex;align-items:center;gap:12px}
+.lesson h2 .n{background:var(--accent);color:var(--on);border-radius:50%;width:38px;height:38px;display:grid;place-items:center;font-size:20px;font-family:inherit;flex:none}
+.rule{background:var(--accent-soft);border-radius:12px;padding:12px 16px;font-size:19px;line-height:2}
+.rule p{margin:2px 0}
+.legend{display:flex;gap:8px 18px;flex-wrap:wrap;justify-content:center;margin:16px 0 6px;font-weight:700}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:6px;background:currentColor;vertical-align:middle}
+.k-i{color:var(--ism)}.k-f{color:var(--fil)}.k-h{color:var(--harf)}
+.exs{display:grid;gap:10px;margin:10px 0 6px}
+.ex{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;border:1px solid var(--line);border-radius:12px;padding:6px 16px;background:var(--paper)}
+.ex .s{font-family:"Amiri",serif;font-size:30px;line-height:2.2}
+.ex .s b{font-weight:700}
+.ex .s .k-star{background:var(--teal-soft);border-radius:8px;padding:0 6px}
+.ex .note{color:var(--muted);font-size:16px}
+h3.sub{font-size:20px;color:var(--teal);margin:22px 0 8px}
+.q{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 10px;background:var(--paper)}
+.q p{margin:0 0 8px;font-weight:700;font-size:18px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{font:inherit;font-size:20px;padding:4px 18px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-family:"Amiri","Noto Naskh Arabic",serif;line-height:1.9}
+.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--card))}
+.opt.wrong{border-color:var(--wrong);background:color-mix(in srgb,var(--wrong) 14%,var(--card))}
+.opt:disabled{cursor:default}
+.fb{font-weight:700;margin-top:6px;min-height:1.6em}.fb.ok{color:var(--ok)}.fb.no{color:var(--wrong)}
+.pager{display:flex;justify-content:space-between;margin:16px 0 0}
+.pager button:disabled{opacity:.3;cursor:default}
+.meta{display:flex;justify-content:space-between;color:var(--muted);flex-wrap:wrap;gap:4px 12px}
+.word{font-family:"Amiri",serif;font-size:64px;font-weight:700;text-align:center;background:var(--teal-soft);border-radius:16px;margin:12px 0 16px;line-height:2.2}
+.baskets{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.basket{font:inherit;font-size:22px;font-weight:700;padding:16px 8px;border-radius:16px;border:3px solid currentColor;background:var(--card);cursor:pointer}
+.basket .ic{display:block;font-size:30px;line-height:1.2}
+.basket.right{background:color-mix(in srgb,var(--ok) 16%,var(--card))}
+.basket.wrong{background:color-mix(in srgb,var(--wrong) 16%,var(--card))}
+.result{text-align:center;font-size:21px}
+.result .score{font-size:60px;font-weight:800;color:var(--accent)}
+.result .btn{margin:6px}
+.game .q p{font-size:20px}
+@media (max-width:600px){.lesson,.game{padding:16px 12px}.ex .s{font-size:26px}.word{font-size:52px}.basket{font-size:19px;padding:12px 4px}}
+</style>
+<style>
+@font-face{font-family:"Amiri";src:url(assets/fonts/amiri-regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Amiri";src:url(assets/fonts/amiri-bold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Amiri";src:url(assets/fonts/amiri-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+  <img src="assets/logo.png" alt="شعار قوافي المستقبل">
+  <h1>النحو للصغار</h1>
+  <p class="tag">على ترتيب «الأجرومية»، بجملٍ سهلةٍ قصيرة</p>
+  <nav class="sections" aria-label="أقسام الموقع">
+    <a href="index.html#madih">مختارات من الشعر</a>
+    <a href="index.html#h-thalab">حكايات شوقي</a>
+    <a href="qutrub.html">مثلث قطرب</a>
+    <a href="nahw.html" aria-current="true">النحو</a>
+    <a href="qisas.html">قصص الأخلاق</a>
+    <a href="wajib.html">الواجب المنزلي</a>
+    <a href="musharakat.html">مشاركات الطلاب</a>
+  </nav>
+</header>
+<div class="levels pills" id="levels"></div>
+<p class="ldesc" id="ldesc"></p>
+<div class="chips pills" id="chips"></div>
+<main id="view"></main>
+<footer>مدرسة المستقبل - جنت • قسم الشعر العربي • إعداد: د. أحمد أبو اليزيد</footer>
+</div>
+<script id="data" type="application/json">[{"n": 1, "name": "الكلمة", "desc": "نتعرّف الكلمات: أنواعها وعلاماتها، والمفرد والمثنى والجمع، والمذكر والمؤنث.", "lessons": [{"id": "kalam", "rules": ["الكلام عند علماء النحو هو الجملة المفيدة: كلماتٌ نفهم منها معنًى تامًّا.", "كلمة «الولد» وحدها لا تكفي، فنسأل: ما له؟ أما «الولد نشيطٌ» فجملة مفيدة نفهمها."], "ex": [["{*:الْوَلَدُ نَشِيطٌ}.", "✓ كلام مفيد"], ["{*:طَلَعَتِ الشَّمْسُ}.", "✓ كلام مفيد"], ["فِي الْبَيْتِ", "✗ ليست كلامًا مفيدًا؛ ماذا في البيت؟"]], "qs": [{"q": "أيُّ هذه كلامٌ مفيد؟", "a": ["نَجَحَ الطَّالِبُ", "فِي الْمَدْرَسَةِ", "الْكِتَابُ الْكَبِيرُ"]}, {"q": "«فِي الْحَدِيقَةِ» … هل هي كلام مفيد؟", "a": ["لا، ينقصها شيء", "نعم، معناها تامّ", "نعم، لأنها كلمتان"]}, {"q": "أكمل لتصير الجملة مفيدة: «الْبَحْرُ …»", "a": ["وَاسِعٌ", "فِي", "عَلَى"]}], "title": "الكلام"}, {"id": "aqsam", "rules": ["الكلمة ثلاثة أنواع: اسمٌ، وفعلٌ، وحرفٌ.", "الاسم: كلمة تدل على إنسان أو حيوان أو شيء أو مكان، مثل: محمد، أسد، قلم، مدرسة.", "الفعل: كلمة تدل على عمل في زمن، مثل: كتب، يلعب، اقرأ.", "الحرف: كلمة لا يظهر معناها إلا مع غيرها، مثل: في، على، من."], "ex": [["{f:ذَهَبَ} {i:مُحَمَّدٌ} {h:إِلَى} {i:الْمَدْرَسَةِ}.", ""], ["{f:يَشْرَبُ} {i:الطِّفْلُ} {i:الْحَلِيبَ}.", ""], ["{i:الْكِتَابُ} {h:عَلَى} {i:الْمَكْتَبِ}.", ""]], "qs": [{"q": "كلمة «قَلَمٌ» نوعها:", "a": ["اسم", "فعل", "حرف"]}, {"q": "كلمة «يَلْعَبُ» نوعها:", "a": ["فعل", "اسم", "حرف"]}, {"q": "كلمة «فِي» نوعها:", "a": ["حرف", "اسم", "فعل"]}, {"q": "كلمة «أَسَدٌ» نوعها:", "a": ["اسم", "حرف", "فعل"]}], "title": "أقسام الكلمة"}, {"id": "alamat-ism", "rules": ["نعرف الاسم بعلامات، إذا قبلت الكلمةُ واحدةً منها فهي اسم:", "١- تقبل «الـ» في أولها: قلم ← القلم.", "٢- تقبل التنوين في آخرها: كتابٌ، كتابًا، كتابٍ.", "٣- تأتي بعد حرف من حروف الجر، فتُكسر في آخرها: في البيتِ، من المسجدِ."], "ex": [["{i:الشَّمْسُ} مُشْرِقَةٌ.", "«الشمس» قبلت «الـ»"], ["هَذَا {i:بَيْتٌ} جَمِيلٌ.", "«بيتٌ» فيها تنوين"], ["لَعِبْنَا {h:فِي} {i:الْحَدِيقَةِ}.", "«الحديقة» جاءت بعد حرف الجر «في»"]], "qs": [{"q": "أيُّ كلمة تقبل «الـ»؟", "a": ["بَابٌ", "ذَهَبَ", "عَلَى"]}, {"q": "في «ذَهَبْتُ إِلَى السُّوقِ» عرفنا أن «السُّوقِ» اسم لأنها:", "a": ["جاءت بعد حرف جر", "جاءت بعد «قد»", "في آخرها سكون"]}, {"q": "أيُّ كلمة فيها تنوين؟", "a": ["قَمَرٌ", "كَتَبَ", "مِنْ"]}], "title": "علامات الاسم"}, {"id": "alamat-fil", "rules": ["ونعرف الفعل بعلامات أيضًا:", "١- يقبل «قد» قبله: قد نجحَ، قد يأتي.", "٢- يقبل «السين» أو «سوف» قبله: سيكتبُ، سوف نلعبُ.", "٣- يقبل تاء التأنيث الساكنة في آخره: كتبتْ فاطمةُ."], "ex": [["{h:قَدْ} {f:حَضَرَ} {i:الْمُعَلِّمُ}.", "«حضر» قبلت «قد»"], ["{f:سَنُسَافِرُ} {i:غَدًا}.", "«نسافر» قبلت السين"], ["{f:قَرَأَتْ} {i:فَاطِمَةُ} {i:الْقِصَّةَ}.", "«قرأتْ» قبلت تاء التأنيث"]], "qs": [{"q": "أيُّ كلمة تقبل «قد»؟", "a": ["حَضَرَ", "قَلَمٌ", "مِنْ"]}, {"q": "أكمل: «سَوْفَ …»", "a": ["نَلْعَبُ", "الْكُرَةُ", "فِي"]}, {"q": "في «نَامَتِ الْقِطَّةُ» عرفنا أن «نَامَ» فعل لأنها:", "a": ["قبلت تاء التأنيث", "قبلت «الـ»", "فيها تنوين"]}], "title": "علامات الفعل"}, {"id": "harf", "rules": ["الحرف لا يقبل علامات الاسم ولا علامات الفعل، ومعناه لا يظهر إلا مع غيره.", "ومن الحروف: من، إلى، عن، على، في، هل، لم، و."], "ex": [["{h:هَلْ} {f:قَرَأْتَ} {i:الدَّرْسَ}؟", ""], ["{f:خَرَجَ} {i:الْعُصْفُورُ} {h:مِنَ} {i:الْعُشِّ}.", ""], ["{f:جَلَسَ} {i:أَحْمَدُ} {h:وَ}{i:خَالِدٌ}.", ""]], "qs": [{"q": "أيُّ هذه حرف؟", "a": ["عَنْ", "عُصْفُورٌ", "طَارَ"]}, {"q": "أيُّ هذه حرف؟", "a": ["هَلْ", "بَحْرٌ", "يَسْبَحُ"]}, {"q": "لماذا «عَلَى» حرف؟", "a": ["لا تقبل علامات الاسم ولا الفعل", "لأنها تقبل «الـ»", "لأنها تقبل «قد»"]}], "title": "الحرف"}, {"id": "anwa-fil", "rules": ["الفعل ثلاثة أنواع:", "الماضي: عملٌ حدث وانتهى: كتبَ، لعبَ.", "المضارع: عملٌ يحدث الآن أو بعد الآن، ويبدأ بحرف من حروف «أنيت»: أكتبُ، نكتبُ، يكتبُ، تكتبُ.", "الأمر: نطلب به أن يقوم أحدٌ بالعمل: اكتبْ، العبْ."], "ex": [["{f:لَعِبَ} {i:الْأَطْفَالُ} {i:أَمْسِ}.", "ماضٍ"], ["{f:يَلْعَبُ} {i:الْأَطْفَالُ} {i:الْآنَ}.", "مضارع"], ["{f:الْعَبْ} {h:مَعَ} {i:أَخِيكَ}.", "أمر"]], "qs": [{"q": "«يَكْتُبُ» فعل:", "a": ["مضارع", "ماضٍ", "أمر"]}, {"q": "«اِجْلِسْ» فعل:", "a": ["أمر", "ماضٍ", "مضارع"]}, {"q": "«شَرِبَ» فعل:", "a": ["ماضٍ", "مضارع", "أمر"]}, {"q": "الفعل المضارع يبدأ بحرف من حروف:", "a": ["أنيت", "قد", "الـ"]}], "title": "أنواع الفعل"}, {"id": "adad", "rules": ["المفرد: يدل على واحد: طالبٌ، شجرةٌ.", "المثنى: يدل على اثنين، نزيد في آخره ألفًا ونونًا أو ياءً ونونًا: طالبان، طالبَين.", "الجمع: يدل على أكثر من اثنين: طلابٌ، معلمون، معلمات."], "ex": [["{i:شَجَرَةٌ} ← {i:شَجَرَتَانِ} ← {i:أَشْجَارٌ}", "مفرد ← مثنى ← جمع"], ["{i:قَلَمٌ} ← {i:قَلَمَانِ} ← {i:أَقْلَامٌ}", "مفرد ← مثنى ← جمع"], ["{f:جَاءَ} {i:الْمُعَلِّمُونَ} {h:وَ}{i:الْمُعَلِّمَاتُ}.", "جمع"]], "qs": [{"q": "«قَلَمَانِ»:", "a": ["مثنى", "مفرد", "جمع"]}, {"q": "«كُتُبٌ»:", "a": ["جمع", "مفرد", "مثنى"]}, {"q": "«وَرْدَةٌ»:", "a": ["مفرد", "مثنى", "جمع"]}, {"q": "مثنى «بَاب»:", "a": ["بَابَانِ", "أَبْوَابٌ", "الْبَابُ"]}], "title": "المفرد والمثنى والجمع"}, {"id": "jins", "rules": ["المذكر: ولدٌ، أسدٌ، قمرٌ. والمؤنث: بنتٌ، شجرةٌ، شمسٌ.", "أشهر علامة للمؤنث التاء المربوطة (ـة) في آخره: معلم ← معلمة.", "ومن المؤنث ما ليس فيه علامة: شمس، أرض، دار."], "ex": [["{i:الْمُعَلِّمُ} {i:نَشِيطٌ}.", "مذكر"], ["{i:الْمُعَلِّمَةُ} {i:نَشِيطَةٌ}.", "مؤنث"], ["{i:الشَّمْسُ} {i:مُشْرِقَةٌ}.", "«الشمس» مؤنث بلا علامة"]], "qs": [{"q": "«حَدِيقَةٌ»:", "a": ["مؤنث", "مذكر"]}, {"q": "«قَمَرٌ»:", "a": ["مذكر", "مؤنث"]}, {"q": "مؤنث «طَبِيبٌ»:", "a": ["طَبِيبَةٌ", "طَبِيبَانِ", "أَطِبَّاءُ"]}], "title": "المذكر والمؤنث"}], "sort": [["قَلَمٌ", "i"], ["كَتَبَ", "f"], ["فِي", "h"], ["الْبَحْرُ", "i"], ["يَلْعَبُ", "f"], ["عَلَى", "h"], ["شَجَرَةٌ", "i"], ["اقْرَأْ", "f"], ["مِنْ", "h"], ["أَسَدٌ", "i"], ["نَامَ", "f"], ["هَلْ", "h"], ["مَدْرَسَةٌ", "i"], ["يَشْرَبُ", "f"], ["إِلَى", "h"], ["عُصْفُورٌ", "i"], ["سَافَرَ", "f"], ["عَنْ", "h"]]}]</script>
+<script>
+(function(){
+  const L=JSON.parse(document.getElementById('data').textContent);
+  const ALL=[{n:1,name:'الكلمة'},{n:2,name:'الجملة والحركة'},{n:3,name:'العلامات الخاصة'}];
+  const KIND={i:'اسم',f:'فعل',h:'حرف'}, ICON={i:'🏷️',f:'🏃',h:'🔗'};
+  const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+  const $=id=>document.getElementById(id);
+  const el=(t,c,h)=>{const e=document.createElement(t); if(c) e.className=c; if(h!=null) e.innerHTML=h; return e;};
+  const shuffle=a=>{a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]];} return a;};
+  const mark=s=>s.replace(/\{([ifh*]):(.*?)\}/g,(m,k,w)=>'<b class="k-'+(k==='*'?'star':k)+'">'+w+'</b>');
+  const view=$('view');
+  let lv=L[0];
+
+  function header(cur){
+    const lvs=$('levels'); lvs.innerHTML='';
+    ALL.forEach(a=>{const has=L.find(x=>x.n===a.n);
+      const b=el('button','','المستوى '+['','الأول','الثاني','الثالث'][a.n]+(has?'':' <small>(قريبًا)</small>'));
+      b.setAttribute('aria-current',has===lv); b.disabled=!has; if(has) b.onclick=()=>{lv=has; lesson(0);}; lvs.appendChild(b);});
+    $('ldesc').textContent=lv.desc;
+    const ch=$('chips'); ch.innerHTML='';
+    lv.lessons.forEach((x,i)=>{const b=el('button','',AR(i+1)+'. '+x.title); b.setAttribute('aria-current',cur===i); b.onclick=()=>lesson(i); ch.appendChild(b);});
+    if(lv.sort.length){const b=el('button','tool','🧺 صنّف الكلمات'); b.setAttribute('aria-current',cur==='sort'); b.onclick=()=>sortGame(); ch.appendChild(b);}
+    const q=el('button','tool','✏️ اختبر نفسك'); q.setAttribute('aria-current',cur==='quiz'); q.onclick=()=>quiz(); ch.appendChild(q);
+  }
+
+  // سؤال اختيار: يصحح فورًا ويعيد true/false عبر done
+  function question(item, done){
+    const box=el('div','q'); box.appendChild(el('p','',item.q));
+    const opts=el('div','opts'), fb=el('div','fb');
+    shuffle(item.a.map((t,i)=>({t,ok:i===0}))).forEach(o=>{
+      const b=el('button','opt',o.t);
+      b.onclick=()=>{
+        opts.querySelectorAll('button').forEach(x=>{x.disabled=true; if(x.dataset.ok) x.classList.add('right');});
+        if(!o.ok) b.classList.add('wrong');
+        fb.className='fb '+(o.ok?'ok':'no'); fb.textContent=o.ok?'أحسنت! ✓':'الإجابة الصحيحة: '+item.a[0];
+        if(done) done(o.ok);
+      };
+      if(o.ok) b.dataset.ok=1; opts.appendChild(b);
+    });
+    box.appendChild(opts); box.appendChild(fb); return box;
+  }
+
+  function lesson(i){
+    header(i); const x=lv.lessons[i]; view.innerHTML='';
+    const box=el('article','lesson panel');
+    box.appendChild(el('h2','','<span class="n">'+AR(i+1)+'</span>'+x.title));
+    box.appendChild(el('div','rule',x.rules.map(r=>'<p>'+r+'</p>').join('')));
+    if(x.ex.some(e=>/\{[ifh]:/.test(e[0])))
+      box.appendChild(el('div','legend','<span class="k-i">اسم</span><span class="k-f">فعل</span><span class="k-h">حرف</span>'));
+    else box.appendChild(el('h3','sub','أمثلة'));
+    const exs=el('div','exs');
+    x.ex.forEach(([s,n])=>exs.appendChild(el('div','ex','<span class="s">'+mark(s)+'</span>'+(n?'<span class="note">'+n+'</span>':''))));
+    box.appendChild(exs);
+    box.appendChild(el('h3','sub','تدرّب'));
+    x.qs.forEach(q=>box.appendChild(question(q)));
+    const pg=el('div','pager'), p=el('button','btn','→ السابق'), nx=el('button','btn','التالي ←');
+    p.disabled=i===0; nx.disabled=i===lv.lessons.length-1; p.onclick=()=>lesson(i-1); nx.onclick=()=>lesson(i+1);
+    pg.appendChild(p); pg.appendChild(nx); box.appendChild(pg);
+    view.appendChild(box);
+    history.replaceState(null,'','#l'+lv.n+'-'+x.id);
+  }
+
+  function sortGame(){
+    header('sort'); const words=shuffle(lv.sort).slice(0,10); let k=0, score=0;
+    const step=()=>{
+      view.innerHTML=''; const box=el('section','game panel');
+      if(k===words.length){ box.classList.add('result');
+        box.appendChild(el('div','score',AR(score)+' / '+AR(words.length)));
+        box.appendChild(el('p','',score===words.length?'ممتاز! صنّفت الكلمات كلها صحيحة.':score>=7?'أحسنت! نتيجة جميلة.':'راجع درس «أقسام الكلمة» ثم حاول مرة أخرى.'));
+        const again=el('button','btn','العب مرة أخرى'); again.onclick=sortGame; box.appendChild(again);
+        view.appendChild(box); return; }
+      const [w,kind]=words[k];
+      box.appendChild(el('div','meta','<span>الكلمة '+AR(k+1)+' من '+AR(words.length)+'</span><span>الصحيح: '+AR(score)+'</span>'));
+      box.appendChild(el('h2','','في أيِّ سلة نضع هذه الكلمة؟'));
+      box.appendChild(el('div','word',w));
+      const bs=el('div','baskets'), fb=el('div','fb');
+      ['i','f','h'].forEach(c=>{
+        const b=el('button','basket k-'+c,'<span class="ic">'+ICON[c]+'</span>'+KIND[c]);
+        b.onclick=()=>{ const ok=c===kind; if(ok) score++;
+          bs.querySelectorAll('button').forEach(x=>x.disabled=true);
+          b.classList.add(ok?'right':'wrong');
+          fb.className='fb '+(ok?'ok':'no'); fb.textContent=ok?'أحسنت! ✓':'«'+w+'» '+KIND[kind]+'.';
+          const nx=el('button','btn',k+1===words.length?'النتيجة':'الكلمة التالية ←'); nx.style.marginTop='10px'; nx.onclick=()=>{k++; step();}; box.appendChild(nx); };
+        bs.appendChild(b);
+      });
+      box.appendChild(bs); box.appendChild(fb); view.appendChild(box);
+    };
+    step(); history.replaceState(null,'','#l'+lv.n+'-sort');
+  }
+
+  function quiz(){
+    header('quiz');
+    const pool=shuffle(lv.lessons.flatMap(x=>x.qs.map(q=>Object.assign({les:x.title},q)))).slice(0,10);
+    let k=0, score=0;
+    const step=()=>{
+      view.innerHTML=''; const box=el('section','game panel');
+      if(k===pool.length){ box.classList.add('result');
+        box.appendChild(el('div','score',AR(score)+' / '+AR(pool.length)));
+        box.appendChild(el('p','',score===pool.length?'ممتاز! أجبت عن الأسئلة كلها.':score>=7?'أحسنت! نتيجة جميلة.':'لا بأس، راجع الدروس ثم حاول مرة أخرى.'));
+        const again=el('button','btn','اختبار جديد'); again.onclick=quiz; box.appendChild(again);
+        view.appendChild(box); return; }
+      const it=pool[k];
+      box.appendChild(el('div','meta','<span>السؤال '+AR(k+1)+' من '+AR(pool.length)+'</span><span>الدرس: '+it.les+'</span>'));
+      box.appendChild(question(it, ok=>{ if(ok) score++;
+        const nx=el('button','btn',k+1===pool.length?'النتيجة':'السؤال التالي ←'); nx.onclick=()=>{k++; step();}; box.appendChild(nx); }));
+      view.appendChild(box);
+    };
+    step(); history.replaceState(null,'','#l'+lv.n+'-quiz');
+  }
+
+  function fromHash(){
+    const m=location.hash.match(/^#l(\d+)-(.+)$/);
+    if(m){ lv=L.find(x=>x.n===+m[1])||L[0];
+      if(m[2]==='sort') sortGame(); else if(m[2]==='quiz') quiz();
+      else lesson(Math.max(0,lv.lessons.findIndex(x=>x.id===m[2]))); }
+    else lesson(0);
+  }
+  window.addEventListener('hashchange',fromHash);
+  fromHash();
+})();
+</script>
+</body>
+</html>
