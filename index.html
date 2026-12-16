@@ -37,20 +37,20 @@ nav.virtues button{font:inherit;font-size:15px;border:1px solid var(--line);back
 nav.virtues button[aria-current="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
 nav.virtues button:disabled{opacity:.45;cursor:default}
 .virtue-intro{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin:24px 0;box-shadow:var(--shadow)}
-.virtue-intro h2{font-family:"Amiri",serif;font-size:32px;margin:0 0 4px;color:var(--accent)}
+.virtue-intro h2{font-family:var(--ar);font-size:32px;margin:0 0 4px;color:var(--accent)}
 .virtue-intro p{margin:0}
 .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:8px 0 16px;color:var(--muted);font-size:15px}
 .toolbar label{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
 .legend{display:flex;gap:14px;flex-wrap:wrap}
 .legend b{font-family:monospace;color:var(--teal)}
 
-.era-head{display:flex;align-items:center;gap:12px;margin:36px 0 12px;color:var(--teal);font-family:"Amiri",serif;font-size:22px;font-weight:700}
+.era-head{display:flex;align-items:center;gap:12px;margin:36px 0 12px;color:var(--teal);font-family:var(--ar);font-size:22px;font-weight:700}
 .era-head::after{content:"";flex:1;height:1px;background:var(--line)}
 
 article.piece{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:0 0 24px;box-shadow:var(--shadow);overflow:hidden}
 .piece-top{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:16px 22px;border-bottom:1px solid var(--line)}
 .num{width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:700;flex:none}
-.poet-name{font-family:"Amiri",serif;font-size:24px;font-weight:700;margin-inline-end:auto}
+.poet-name{font-family:var(--ar);font-size:24px;font-weight:700;margin-inline-end:auto}
 .tag{font-size:13px;padding:2px 10px;border-radius:999px;background:var(--teal-soft);color:var(--teal);white-space:nowrap}
 .tag.meter{background:var(--accent-soft);color:var(--accent)}
 
@@ -58,7 +58,7 @@ article.piece{background:var(--card);border:1px solid var(--line);border-radius:
 .bio strong{color:var(--ink)}
 .bio .note{margin-top:6px;font-size:14px;color:var(--muted);font-style:italic}
 
-.poem{padding:22px 16px 10px;font-family:"Amiri",serif;font-size:clamp(21px,2.6vw,25px);line-height:2.3}
+.poem{padding:22px 16px 10px;font-family:var(--ar);font-size:clamp(21px,2.6vw,25px);line-height:2.3}
 .bayt{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin:0 0 6px}
 .bayt .sh{text-align:center;white-space:nowrap}
 .bayt.solo .sh{grid-column:1/-1;text-align:center!important}
@@ -79,20 +79,20 @@ details.block[open]>summary::before{transform:rotate(-90deg)}
 .block-body{padding:0 22px 18px}
 
 .meter-box{background:var(--accent-soft);border-radius:10px;padding:10px 14px;margin:0 0 14px;font-size:15px}
-.meter-box .key{font-family:"Amiri",serif;font-size:19px}
+.meter-box .key{font-family:var(--ar);font-size:19px}
 .scan-bayt{margin:0 0 14px}
 .scan-bayt .lbl{font-size:13px;color:var(--muted);margin:0 0 4px}
 .scan-row{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}
 .cell{flex:1 1 0;min-width:96px;border:1px solid var(--line);border-radius:8px;padding:6px 6px 4px;text-align:center;background:var(--card)}
-.cell .ar{font-family:"Amiri",serif;font-size:19px;line-height:1.8}
-.cell .sy{display:flex;justify-content:center;gap:1px;font-family:"Amiri",serif;font-size:17px;color:var(--teal);direction:rtl}
+.cell .ar{font-family:var(--ar);font-size:19px;line-height:1.8}
+.cell .sy{display:flex;justify-content:center;gap:1px;font-family:var(--ar);font-size:17px;color:var(--teal);direction:rtl}
 .cell .sy span{display:inline-block;min-width:.55em}
-.cell .tf{font-family:"Amiri",serif;font-size:16px;color:var(--accent);font-weight:700}
+.cell .tf{font-family:var(--ar);font-size:16px;color:var(--accent);font-weight:700}
 .cell .zh{font-size:12px;color:var(--rose)}
 .shatr-tag{font-size:12px;color:var(--muted);align-self:center;width:34px;flex:none}
 
 dl.vocab{display:grid;grid-template-columns:max-content 1fr;gap:6px 14px;margin:0}
-dl.vocab dt{font-family:"Amiri",serif;font-weight:700;font-size:19px;color:var(--accent)}
+dl.vocab dt{font-family:var(--ar);font-weight:700;font-size:19px;color:var(--accent)}
 dl.vocab dd{margin:0}
 .lesson{margin:0;padding:14px 22px;background:var(--teal-soft);color:var(--teal);font-weight:600}
 .lesson::before{content:"الدرس: ";font-weight:700}
@@ -138,6 +138,15 @@ body.compact .piece.open .more::before{content:"اختصر ▴"}
 @font-face{font-family:"Amiri";src:url(assets/fonts/amiri-bold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
 @font-face{font-family:"Amiri";src:url(assets/fonts/amiri-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
 </style>
+<style id="fontsw">
+:root{--ar:"Amiri",serif}
+html.naskh{--ar:"Noto Naskh Arabic","Amiri",serif}
+.fontsw{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:10px 0 0;font-size:14px;color:var(--muted)}
+.fontsw button{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 14px;border-radius:999px;cursor:pointer}
+.fontsw button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.fontsw [data-f="amiri"]{font-family:"Amiri",serif}
+.fontsw [data-f="naskh"]{font-family:"Noto Naskh Arabic",serif}
+</style>
 </head>
 <body class="hide-scan">
 <div class="wrap">
@@ -157,6 +166,19 @@ body.compact .piece.open .more::before{content:"اختصر ▴"}
       <a href="musharakat.html">مشاركات الطلاب</a>
     </nav>
   </header>
+<div class="fontsw" role="group" aria-label="خط القراءة">
+  <span>الخط:</span>
+  <button type="button" data-f="amiri">أميري</button>
+  <button type="button" data-f="naskh">النسخ</button>
+</div>
+<script>
+(function(){
+  const set=f=>{document.documentElement.classList.toggle('naskh',f==='naskh');
+    document.querySelectorAll('.fontsw button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));};
+  set(localStorage.getItem('qiraa-font')||'amiri');
+  document.querySelectorAll('.fontsw button').forEach(b=>b.onclick=()=>{localStorage.setItem('qiraa-font',b.dataset.f); set(b.dataset.f);});
+})();
+</script>
 
   <nav class="virtues" id="virtues" aria-label="أبواب المختارات"></nav>
 
