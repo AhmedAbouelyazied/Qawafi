@@ -38,8 +38,23 @@ nav.sections a[aria-current="true"]{background:var(--teal);border-color:var(--te
 .btn{font:inherit;font-weight:700;padding:6px 20px;border-radius:10px;border:none;background:var(--teal);color:var(--on);cursor:pointer}
 .btn:disabled{opacity:.35;cursor:default}
 footer{color:var(--muted);text-align:center;font-size:14px;padding:30px 0 50px}
-.week{padding:22px 24px;margin:26px 0}
-.dates{display:flex;justify-content:center;gap:8px 26px;flex-wrap:wrap;background:var(--accent-soft);border-radius:12px;padding:10px 16px;font-size:18px}
+.hint{text-align:center;color:var(--muted);margin:18px 0 0}
+.week{padding:0;margin:16px 0;overflow:hidden}
+.week summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;padding:14px 18px;background:var(--accent-soft)}
+.week summary::-webkit-details-marker{display:none}
+.week summary:focus-visible{outline:3px solid var(--teal);outline-offset:-3px}
+.week[open] summary{border-bottom:1px solid var(--line)}
+.week>.tasks,.week>.done{margin-inline:20px}.week>.done{margin-bottom:16px}
+.dates{display:flex;gap:4px 22px;flex-wrap:wrap;font-size:18px}
+.meta{display:flex;align-items:center;gap:10px;font-size:15px}
+.now{display:none;background:var(--teal);color:var(--on);border-radius:999px;padding:0 12px;font-weight:700}
+.week.cur .now{display:inline}
+.count{color:var(--muted);font-weight:700}
+.arrow{font-size:20px;color:var(--accent);transition:transform .2s}
+.week[open] .arrow{transform:rotate(180deg)}
+@media (prefers-reduced-motion:reduce){.arrow{transition:none}}
+.week.past summary{background:var(--paper)}
+.week>.done:empty{min-height:0;margin-top:0}
 .dates b{color:var(--accent)}
 .tasks{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}
 .tasks li{display:flex;align-items:flex-start;gap:14px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--paper)}
@@ -56,7 +71,7 @@ footer{color:var(--muted);text-align:center;font-size:14px;padding:30px 0 50px}
 .roots a{font-size:15px;letter-spacing:2px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:0 12px;text-decoration:none;color:var(--ink)}
 .roots a:hover{border-color:var(--teal);color:var(--teal)}
 .done{text-align:center;font-weight:700;color:var(--teal);margin:14px 0 0;min-height:1.9em}
-@media (max-width:600px){.week{padding:16px 12px}.tasks li{flex-wrap:wrap}.tasks .t{flex:1 1 200px}.tasks .go{margin-inline-start:auto}}
+@media (max-width:600px){.week>.tasks,.week>.done{margin-inline:10px}.week summary{padding:12px}.dates{font-size:16px}.tasks li{flex-wrap:wrap}.tasks .t{flex:1 1 200px}.tasks .go{margin-inline-start:auto}}
 </style>
 <style>
 @font-face{font-family:"Amiri";src:url(assets/fonts/amiri-regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
@@ -82,22 +97,46 @@ footer{color:var(--muted);text-align:center;font-size:14px;padding:30px 0 50px}
     <a href="musharakat.html">مشاركات الطلاب</a>
   </nav>
 </header>
-<section class="week panel">
-  <div class="dates"><span>من يوم <b>الأحد ٦ ديسمبر</b></span><span>إلى يوم <b>السبت ١٢ ديسمبر ٢٠٢٦</b></span></div>
+<p class="hint">اضغط على الأسبوع لتعرض واجبه أو تطويه.</p>
+<details class="week panel" data-from="2026-12-20" data-to="2026-12-26">
+  <summary><span class="dates"><span>من يوم <b>الأحد ٢٠ ديسمبر</b></span><span>إلى يوم <b>السبت ٢٦ ديسمبر ٢٠٢٦</b></span></span>
+    <span class="meta"><span class="now">هذا الأسبوع</span><span class="count"></span><span class="arrow" aria-hidden="true">▾</span></span></summary>
+  <ol class="tasks"><li><label><input type="checkbox" data-k="2026-12-20-0"><span class="n">١</span></label><div class="t"><a href="qisas.html#sidq-3">قراءة قصة «الدَّرَجَةُ الزَّائِدَةُ» من قصص الأخلاق</a></div><a class="go" href="qisas.html#sidq-3">افتح ←</a></li><li><label><input type="checkbox" data-k="2026-12-20-1"><span class="n">٢</span></label><div class="t"><a href="qutrub.html#ghamr">مراجعة مثلث قطرب من البداية حتى مادة (ص ر ة)</a><p class="note">١٨ كلمة:</p><div class="roots"><a href="qutrub.html#ghamr">غ م ر</a><a href="qutrub.html#salam">س ل ا م</a><a href="qutrub.html#kalam">ك ل ا م</a><a href="qutrub.html#harra">ح ر ة</a><a href="qutrub.html#hilm">ح ل م</a><a href="qutrub.html#sabt">س ب ت</a><a href="qutrub.html#sahm">س هـ م</a><a href="qutrub.html#daawa">د ع و</a><a href="qutrub.html#shurb">ش ر ب</a><a href="qutrub.html#khrq">خ ر ق</a><a href="qutrub.html#laha">ل ح ا</a><a href="qutrub.html#qast">ق س ط</a><a href="qutrub.html#arf">ع ر ف</a><a href="qutrub.html#lamma">ل م ة</a><a href="qutrub.html#mask">م س ك</a><a href="qutrub.html#hijr">ح ج ر</a><a href="qutrub.html#saqt">س ق ط</a><a href="qutrub.html#surra">ص ر ة</a></div></div><a class="go" href="qutrub.html#ghamr">افتح ←</a></li><li><label><input type="checkbox" data-k="2026-12-20-2"><span class="n">٣</span></label><div class="t"><a href="qutrub.html#nazm">مراجعة مقدمة نظم المكناسي «المُورِث»</a></div><a class="go" href="qutrub.html#nazm">افتح ←</a></li><li><label><input type="checkbox" data-k="2026-12-20-3"><span class="n">٤</span></label><div class="t"><a href="index.html#h-ashbal">مراجعة قصيدة «لمّا دعا داعي أبي الأشبال» لأحمد شوقي</a></div><a class="go" href="index.html#h-ashbal">افتح ←</a></li><li><label><input type="checkbox" data-k="2026-12-20-4"><span class="n">٥</span></label><div class="t"><a href="index.html#h-naja">مراجعة قصيدة «النعجتان» لأحمد شوقي</a></div><a class="go" href="index.html#h-naja">افتح ←</a></li></ol>
+  <p class="done" aria-live="polite"></p>
+</details>
+<details class="week panel" data-from="2026-12-13" data-to="2026-12-19">
+  <summary><span class="dates"><span>من يوم <b>الأحد ١٣ ديسمبر</b></span><span>إلى يوم <b>السبت ١٩ ديسمبر ٢٠٢٦</b></span></span>
+    <span class="meta"><span class="now">هذا الأسبوع</span><span class="count"></span><span class="arrow" aria-hidden="true">▾</span></span></summary>
+  <ol class="tasks"><li><label><input type="checkbox" data-k="2026-12-13-0"><span class="n">١</span></label><div class="t"><a href="qisas.html#sidq-2">قراءة قصة «الرَّاعِي وَالذِّئْبُ» من قصص الأخلاق</a></div><a class="go" href="qisas.html#sidq-2">افتح ←</a></li><li><label><input type="checkbox" data-k="2026-12-13-1"><span class="n">٢</span></label><div class="t"><a href="qutrub.html#ghamr">مراجعة مثلث قطرب من البداية حتى مادة (م س ك)</a><p class="note">١٥ كلمة:</p><div class="roots"><a href="qutrub.html#ghamr">غ م ر</a><a href="qutrub.html#salam">س ل ا م</a><a href="qutrub.html#kalam">ك ل ا م</a><a href="qutrub.html#harra">ح ر ة</a><a href="qutrub.html#hilm">ح ل م</a><a href="qutrub.html#sabt">س ب ت</a><a href="qutrub.html#sahm">س هـ م</a><a href="qutrub.html#daawa">د ع و</a><a href="qutrub.html#shurb">ش ر ب</a><a href="qutrub.html#khrq">خ ر ق</a><a href="qutrub.html#laha">ل ح ا</a><a href="qutrub.html#qast">ق س ط</a><a href="qutrub.html#arf">ع ر ف</a><a href="qutrub.html#lamma">ل م ة</a><a href="qutrub.html#mask">م س ك</a></div></div><a class="go" href="qutrub.html#ghamr">افتح ←</a></li><li><label><input type="checkbox" data-k="2026-12-13-2"><span class="n">٣</span></label><div class="t"><a href="qutrub.html#nazm">مراجعة مقدمة نظم المكناسي «المُورِث»</a></div><a class="go" href="qutrub.html#nazm">افتح ←</a></li><li><label><input type="checkbox" data-k="2026-12-13-3"><span class="n">٤</span></label><div class="t"><a href="index.html#h-ashbal">مراجعة قصيدة «لمّا دعا داعي أبي الأشبال» لأحمد شوقي</a></div><a class="go" href="index.html#h-ashbal">افتح ←</a></li></ol>
+  <p class="done" aria-live="polite"></p>
+</details>
+<details class="week panel" data-from="2026-12-06" data-to="2026-12-12">
+  <summary><span class="dates"><span>من يوم <b>الأحد ٦ ديسمبر</b></span><span>إلى يوم <b>السبت ١٢ ديسمبر ٢٠٢٦</b></span></span>
+    <span class="meta"><span class="now">هذا الأسبوع</span><span class="count"></span><span class="arrow" aria-hidden="true">▾</span></span></summary>
   <ol class="tasks"><li><label><input type="checkbox" data-k="2026-12-06-0"><span class="n">١</span></label><div class="t"><a href="qisas.html#sidq-1">قراءة قصة «الْمِزْهَرِيَّةُ الْمَكْسُورَةُ» من قصص الأخلاق</a></div><a class="go" href="qisas.html#sidq-1">افتح ←</a></li><li><label><input type="checkbox" data-k="2026-12-06-1"><span class="n">٢</span></label><div class="t"><a href="qutrub.html#ghamr">مراجعة مثلث قطرب من البداية حتى مادة (ق س ط)</a><p class="note">١٢ كلمة:</p><div class="roots"><a href="qutrub.html#ghamr">غ م ر</a><a href="qutrub.html#salam">س ل ا م</a><a href="qutrub.html#kalam">ك ل ا م</a><a href="qutrub.html#harra">ح ر ة</a><a href="qutrub.html#hilm">ح ل م</a><a href="qutrub.html#sabt">س ب ت</a><a href="qutrub.html#sahm">س هـ م</a><a href="qutrub.html#daawa">د ع و</a><a href="qutrub.html#shurb">ش ر ب</a><a href="qutrub.html#khrq">خ ر ق</a><a href="qutrub.html#laha">ل ح ا</a><a href="qutrub.html#qast">ق س ط</a></div></div><a class="go" href="qutrub.html#ghamr">افتح ←</a></li><li><label><input type="checkbox" data-k="2026-12-06-2"><span class="n">٣</span></label><div class="t"><a href="qutrub.html#nazm">مراجعة مقدمة نظم المكناسي «المُورِث»</a></div><a class="go" href="qutrub.html#nazm">افتح ←</a></li><li><label><input type="checkbox" data-k="2026-12-06-3"><span class="n">٤</span></label><div class="t"><a href="index.html#h-ashbal">مراجعة قصيدة «لمّا دعا داعي أبي الأشبال» لأحمد شوقي</a></div><a class="go" href="index.html#h-ashbal">افتح ←</a></li></ol>
   <p class="done" aria-live="polite"></p>
-</section>
+</details>
 <footer>مدرسة المستقبل - جنت • قسم الشعر العربي • إعداد: د. أحمد أبو اليزيد</footer>
 </div>
 <script>
 document.querySelectorAll('.week').forEach(w=>{
   const boxes=[...w.querySelectorAll('input[type=checkbox]')], msg=w.querySelector('.done');
+  const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]), cnt=w.querySelector('.count');
   const upd=()=>{boxes.forEach(b=>b.closest('li').classList.toggle('ok',b.checked));
-    msg.textContent=boxes.every(b=>b.checked)?'أحسنت! أنجزت واجب هذا الأسبوع كله.':'';};
+    const k=boxes.filter(b=>b.checked).length; cnt.textContent='أنجزت '+AR(k)+' من '+AR(boxes.length);
+    msg.textContent=k===boxes.length?'أحسنت! أنجزت واجب هذا الأسبوع كله.':'';};
   boxes.forEach(b=>{try{b.checked=localStorage.getItem('wajib-'+b.dataset.k)==='1';}catch(e){}
     b.addEventListener('change',()=>{try{localStorage.setItem('wajib-'+b.dataset.k,b.checked?'1':'0');}catch(e){} upd();});});
   upd();
 });
+// يُفتح أسبوع اليوم (أو أقرب أسبوع قادم، أو أحدث أسبوع)، وتبقى البقية مطويّة يفتحها الطالب بضغطة
+(()=>{const t=new Date(), today=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
+  const W=[...document.querySelectorAll('.week')];
+  W.forEach(w=>{if(w.dataset.to<today) w.classList.add('past');});
+  const cur=W.find(w=>w.dataset.from<=today&&today<=w.dataset.to);
+  if(cur) cur.classList.add('cur');
+  const open=cur||W.filter(w=>w.dataset.from>today).pop()||W[0];
+  if(open) open.open=true;})();
 </script>
 </body>
 </html>
